@@ -8,7 +8,7 @@
 
 	단, UX 를 위해 클릭을 유도 할 수 있는 animation 필요
 
-![29Cm_web](../../assets/29Cm_web.png)
+![29Cm_web](../../blob/develop/assets/29Cm_web.png)
 
 *benchmark* : [29cm site](www.29cm.co.kr)
 
@@ -18,7 +18,7 @@
 
 	각 미술품은 1명의 화가와 여러명의 유저, 만약 팔렸을때 구매자가 DB로 구현되어야 한다.
 
-![CRUD_plan](../../assets/CRUD_plan.svg)
+![CRUD_plan](../../blob/develop/assets/CRUD_plan.svg)
 
 
 
