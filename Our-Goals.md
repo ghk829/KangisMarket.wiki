@@ -1,5 +1,3 @@
-# Our goal pages
-
 #### Main view
 
  	Kangis market에서 가장 중요한 View. 실제 물건이 거래되고 보여지는 페이지
@@ -8,8 +6,7 @@
 
 	단, UX 를 위해 클릭을 유도 할 수 있는 animation 필요
 
-![29Cm_web](../../tree/develop/assets/29Cm_web.png)
-
+![29Cm_web](https://github.com/ghk829/KangisMarket/blob/develop/assets/29Cm_web.png)
 *benchmark* : [29cm site](www.29cm.co.kr)
 
 
@@ -18,7 +15,7 @@
 
 	각 미술품은 1명의 화가와 여러명의 유저, 만약 팔렸을때 구매자가 DB로 구현되어야 한다.
 
-![CRUD_plan](../../tree/develop/assets/CRUD_plan.svg)
+![CRUD_plan](https://github.com/ghk829/KangisMarket/blob/develop/assets/CRUD_plan.svg)
 
 
 
@@ -32,7 +29,7 @@
 
 	각 게시글에 View를 Sorting하여 근 1시간 내에 가장 높은 조회수 등락을 확인 할 수있음
 
-<img src="./assets/Naver_rank.png" style="width:400px">
+<img src="https://github.com/ghk829/KangisMarket/blob/develop/assets/Naver_rank.png" style="width:400px">
 
 
 
