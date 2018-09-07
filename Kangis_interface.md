@@ -20,7 +20,8 @@
 
 - 관계
   
-  Belongs_to:  - \n
+  Belongs_to:  - 
+
   Has_many: Artworks, Comments
 
 ### 2. Artwork
@@ -30,6 +31,7 @@
 - 관계
 
   Belongs_to: User(Artist)
+
   Has_many: Comments
 
 ### 3. Comment
@@ -40,6 +42,7 @@
 - 관계
 
   Belongs_to: User, Artwork
+
   Has_many: -
 
 ### 4. Page layout
