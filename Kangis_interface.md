@@ -20,7 +20,7 @@
 
 - 관계
   
-  Belongs_to:  - 
+  Belongs_to:  - \n
   Has_many: Artworks, Comments
 
 ### 2. Artwork
