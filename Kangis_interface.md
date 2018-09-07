@@ -3,6 +3,7 @@
 - User
 - Artwork
 - Comment
+- Page Layout
 
 ### 1. User
 
@@ -26,3 +27,5 @@
 - 모든 코멘트는 작품 설명 아래에서 자유롭게 토론 가능한 공간이다
 - 작품 내용과 무관한 댓글은 신고를 통해 블라인드 처리되고, 이후 관리자에 의해 삭제
 
+### 4. Page layout
+https://github.com/sociablesasha/SHOP-Template.git
